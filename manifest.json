@@ -1,0 +1,6 @@
+{
+  "name": "Femme Jam (Prototyp)",
+  "description": "Ein WebM-Loop, der im Tempo des Songs läuft.",
+  "main": "femme-jam.js",
+  "readme": "README.md"
+}
