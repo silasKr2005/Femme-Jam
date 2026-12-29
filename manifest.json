@@ -4,6 +4,6 @@
     "description": "A WebM loop of Femme Soule vibing to your music",
     "main": "femme-jam.js",
     "preview": "preview.png",
-    "readme": "README.md"
+    "readme": "MARKETPLACE.md"
   }
 ]
