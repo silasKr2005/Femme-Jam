@@ -1,6 +1,6 @@
 {
-  "name": "Femme Jam (Prototyp)",
-  "description": "Ein WebM-Loop, der im Tempo des Songs läuft.",
+  "name": "Femme Jam",
+  "description": "A WebM loop of Femme Soule vibing to your music",
   "main": "femme-jam.js",
   "readme": "README.md"
 }
