@@ -12,7 +12,7 @@
   const ANIMATIONS = {
     vibe: { label: "Femme Vibe", bpm: 116.5 },
     jam: { label: "Femme Jam", bpm: 113.2 },
-    dance: { label: "Femme Lil Dance", bpm: 125 },
+    dance: { label: "Femme Dance", bpm: 125 },
     custom: { label: "Eigenes Video", bpm: 116.5 },
   };
   const RANDOM_POOL = ["vibe", "jam", "dance"];
@@ -62,7 +62,7 @@
     [...Object.keys(ANIMATIONS), "idle"].map((name) => [name, makeVideo()]));
 
   const panel = document.createElement("div");
-  panel.style.cssText = "position:fixed;z-index:10001;display:none;width:260px;max-height:calc(100vh - 180px);overflow:auto;padding:12px;border-radius:8px;background:#222;color:#fff;font-size:13px";
+  panel.style.cssText = "position:fixed;z-index:10001;display:none;width:270px;max-height:calc(100vh - 180px);overflow:auto;padding:12px;border-radius:8px;background:#222;color:#fff;font-size:13px";
   panel.innerHTML = `
     <label>Animation BPM <input type="number" min="20" max="300" step="0.1" data-id="loopBpm" style="width:70px"></label><br><br>
     <label>Size <input type="range" min="100" max="500" data-id="size"></label>
